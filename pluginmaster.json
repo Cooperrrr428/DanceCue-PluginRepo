@@ -3,7 +3,7 @@
     "Author": "Cooperrrr428",
     "Name": "DanceCue 舞序",
     "InternalName": "DanceCue",
-    "AssemblyVersion": "0.1.2.0",
+    "AssemblyVersion": "0.1.3.0",
     "Description": "DanceCue 单人本地版：读取本机 JSON 编舞文件或 FF14 宏 TXT，预览时间轴，并在本机按绝对时间发送游戏命令。/dancecue 打开窗口。内置 6 秒冒烟测试；自己的脚本可放「我的编舞JSON」。",
     "ApplicableVersion": "any",
     "Tags": [
@@ -25,10 +25,10 @@
     "RepoUrl": "https://github.com/Cooperrrr428/DanceCue-PluginRepo",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798583722,
-    "DownloadLinkInstall": "https://cooperrrr428.github.io/DanceCue-PluginRepo/DanceCue-0.1.2.0.zip",
-    "DownloadLinkUpdate": "https://cooperrrr428.github.io/DanceCue-PluginRepo/DanceCue-0.1.2.0.zip",
-    "Changelog": "0.1.2: Removed the bundled full-length choreography demo and its button; the 6-second smoke test remains. 0.1.1: Chinese-named sample/script folders with notes. 0.1.0: first local-only MVP.",
-    "DownloadLinkTesting": "https://cooperrrr428.github.io/DanceCue-PluginRepo/DanceCue-0.1.2.0.zip"
+    "LastUpdate": 1798584476,
+    "DownloadLinkInstall": "https://cooperrrr428.github.io/DanceCue-PluginRepo/DanceCue-0.1.3.0.zip",
+    "DownloadLinkUpdate": "https://cooperrrr428.github.io/DanceCue-PluginRepo/DanceCue-0.1.3.0.zip",
+    "Changelog": "0.1.3: Fixed repository installation (omit local WorkingPluginId from the shipped manifest). 0.1.2: Removed the bundled full-length choreography demo and its button; the 6-second smoke test remains. 0.1.1: Chinese-named sample/script folders with notes. 0.1.0: first local-only MVP.",
+    "DownloadLinkTesting": "https://cooperrrr428.github.io/DanceCue-PluginRepo/DanceCue-0.1.3.0.zip"
   }
 ]
